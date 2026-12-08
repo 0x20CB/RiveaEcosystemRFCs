@@ -1,0 +1,13 @@
+# [Rivea] Dashboard
+
+## Description
+
+The Dashboard to RiveaEcosystem introduces a new environment in which web 3.20 actions can take place by using technology like blockchains and rye architecture to create interconnected systems that are easy to use.
+
+## Outline
+
+- Mina (Recursive ZK-Proofs) / Halo
+- Ethereum
+- Solana
+- Bitcoin
+- Rye
